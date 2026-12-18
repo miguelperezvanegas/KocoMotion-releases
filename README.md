@@ -172,6 +172,9 @@ This repository hosts the official public releases of **KocoMotion Studio Pro**,
 
 The application source code remains proprietary (All Rights Reserved). Third-party license notices, including FFmpeg (GPLv3), are installed alongside the application in the `Licencias\` folder.
 
+- [Privacy policy](https://kocomotion-studio.web.app/privacy)
+- [FFmpeg source and licenses for the Microsoft Store package](https://github.com/miguelperezvanegas/KocoMotion-releases/releases/tag/ffmpeg-export-9.0.2-r1)
+
 ---
 
 <a id="español"></a>
@@ -198,8 +201,12 @@ The application source code remains proprietary (All Rights Reserved). Third-par
 
 Los videos y animaciones que crees con KocoMotion pueden utilizarse en proyectos personales y comerciales sin restricciones adicionales por parte de KocoMotion. Respeta los derechos de los recursos de terceros que utilices.
 
+[Política de privacidad](https://kocomotion-studio.web.app/privacy#es) · [Fuentes y licencias de FFmpeg para Microsoft Store](https://github.com/miguelperezvanegas/KocoMotion-releases/releases/tag/ffmpeg-export-9.0.2-r1)
+
 ### 🇧🇷 Português
 
 **KocoMotion Studio Pro** dá vida a fotos e ilustrações com efeitos de água, vento, fogo, luz e partículas, camadas animadas e exportação em **MP4, GIF, WebP e MOV com transparência**. A interface atual está em espanhol. Português e inglês estão previstos para a v0.2.0.
 
 Baixe o instalador `.exe` na seção **Assets** da [versão mais recente](https://github.com/miguelperezvanegas/KocoMotion-releases/releases/latest). Os vídeos e as animações criados com o KocoMotion podem ser usados em projetos pessoais e comerciais sem restrições adicionais por parte do KocoMotion. Respeite os direitos dos materiais de terceiros que utilizar.
+
+[Política de privacidade](https://kocomotion-studio.web.app/privacy#pt) · [Código-fonte e licenças do FFmpeg para Microsoft Store](https://github.com/miguelperezvanegas/KocoMotion-releases/releases/tag/ffmpeg-export-9.0.2-r1)
