@@ -7,17 +7,17 @@
     <img src="https://img.shields.io/github/v/release/miguelperezvanegas/KocoMotion-releases?display_name=tag&style=for-the-badge&color=ea580c&label=Latest%20Release" alt="Latest Release" />
   </a>
   <a href="https://github.com/miguelperezvanegas/KocoMotion-releases/releases">
-    <img src="https://img.shields.io/github/downloads/miguelperezvanegas/KocoMotion-releases/total?style=for-the-badge&color=f59e0b&label=Downloads" alt="Total Downloads" />
+    <img src="https://img.shields.io/github/downloads/miguelperezvanegas/KocoMotion-releases/total?style=for-the-badge&color=f59e0b&label=File%20Downloads" alt="Total release-file downloads, including verification files" />
   </a>
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11 x64" />
-  <img src="https://img.shields.io/badge/Engine-Rust%20%2B%20DirectX%2012-18181b?style=for-the-badge&logo=rust&logoColor=f59e0b" alt="Rust + DirectX 12" />
+  <img src="https://img.shields.io/badge/Creative%20Effects-50-18181b?style=for-the-badge&color=f59e0b" alt="50 creative effects" />
   <a href="https://kocomotion-studio.web.app">
     <img src="https://img.shields.io/badge/Website-kocomotion--studio.web.app-e11d48?style=for-the-badge" alt="Official Website" />
   </a>
 </p>
 
 <p align="center">
-  <strong>Bring still images to life with real-time DirectX 12 GPU motion, organic physics, layered timeline keyframes, and lossless video export.</strong>
+  <strong>Bring your photos and illustrations to life. Add water, wind, fire, light and particles to your artwork and export high-quality animated scenes.</strong>
 </p>
 
 <p align="center">
@@ -32,13 +32,21 @@
   <a href="https://github.com/miguelperezvanegas/KocoMotion-releases/issues/new/choose"><strong>💬 Feedback &amp; Bugs</strong></a>
 </p>
 
+**Free initial release for Windows 10 / 11 (64-bit).** Use the videos and animations you create in personal and commercial projects. The current desktop interface is in Spanish, with English and Portuguese planned for v0.2.0.
+
+To download, open the [latest release](https://github.com/miguelperezvanegas/KocoMotion-releases/releases/latest) and select the **KocoMotion-Setup `.exe`** under **Assets**. Keep your internet connection active during installation to prepare video export. See the [installation guide](#quick-installation-windows-10--11-64-bit) and [requirements](#system-requirements).
+
+**Primera versión gratuita para Windows 10 / 11 (64 bits).** Utiliza tus videos y animaciones en proyectos personales y comerciales. La interfaz está en español. Elige el archivo **KocoMotion-Setup `.exe`** de la [última versión](https://github.com/miguelperezvanegas/KocoMotion-releases/releases/latest) y consulta la [guía en español](#español).
+
+**Primeira versão gratuita para Windows 10 / 11 (64 bits).** Use seus vídeos e animações em projetos pessoais e comerciais. A interface atual está em espanhol. Baixe o arquivo **KocoMotion-Setup `.exe`** na seção **Assets** da [versão mais recente](https://github.com/miguelperezvanegas/KocoMotion-releases/releases/latest).
+
 ---
 
 <a id="gallery"></a>
 
 ## Inside KocoMotion Studio Pro
 
-### 1. Real-Time Scene Workspace & Radial Brush HUD
+### 1. Real-Time Scene Workspace & Radial Brush
 <p align="center">
   <img src="assets/screenshots/01-studio-workspace.webp" alt="KocoMotion Studio Pro full workspace with 18 active layers, Effects catalog, radial brush dial, and 360-degree directional controls" width="100%" />
 </p>
@@ -95,9 +103,9 @@ Turn any title or custom font into living **Snow, Electric Lightning, Fire, Wate
 
 ## What is KocoMotion Studio Pro?
 
-**KocoMotion Studio Pro** is a native Windows desktop animation suite powered by **DirectX 12**. Turn photographs, digital illustrations, and 3D renders (PNG, JPEG, WebP) into living scenes with directional water streams, wind-driven trees and foliage, volumetric fire and rays, animated text materials, layer extraction, and a layered keyframe timeline — then export crisp loops ready for video editors or social media.
+**KocoMotion Studio Pro** is a Windows animation studio for photographs, digital illustrations, and 3D renders (PNG, JPEG, WebP). Animate flowing water, wind-driven trees and foliage, fire, light and text. Isolate subjects, combine independent layers, adjust motion on a timeline and export loops for video editing or social media.
 
-> **Language note:** The initial `v0.1.0` desktop interface is in **Spanish**. Full **English** and **Portuguese** UI support is planned for **`v0.2.0`**.
+> The current desktop interface is in **Spanish**. English and Portuguese are planned for v0.2.0.
 
 ---
 
@@ -105,17 +113,17 @@ Turn any title or custom font into living **Snow, Electric Lightning, Fire, Wate
 
 | Area | What's Included |
 | :--- | :--- |
-| **DirectX 12 GPU Engine** | Real-time hardware-accelerated composition with adaptive preview modes (*Normal* and *Ligera al reproducir*) so high-resolution artwork stays fluid while editing. |
+| **Real-Time Preview** | See your effects while editing, with adjustable preview quality for detailed scenes. |
 | **50 Effects in 13 Categories** | **Water** (ripples, cascades, linear flow, caustics, bubbles), **Vegetation** (anchored pine/broadleaf trees, swaying grass, foliage wind), **Deformations** (bend, stretch, rotate, circular/radial flow, swirl, cloth waves), **Fire & Heat** (fireplace flames, heat distortion, embers), **Weather & Atmosphere** (rain, snow, drifting fog, soft clouds, surface steam, falling leaves/petals), **Lighting** (volumetric god rays, shine, directional 2D rim light), **Night Sky** (twinkling stars, shooting stars, moon & clouds), **Fantasy** (aurora borealis, light portal), **Surfaces** (raindrops on glass, cobweb), **Animated Objects** (flying birds & butterflies), **Depth of Field** & **3D Parallax Camera**. |
 | **Layered Timeline & Keyframes** | Dedicated **Composición** and **Animación** modes, clip interval moving & trimming with speed preservation, draggable opacity/blend keyframes, frame-snapped editing, and full Undo/Redo history. |
 | **Layer Extraction & Studio Assets** | Separate foreground subjects onto independent depth layers, paint precision visibility masks, place custom animated sprite emitters, and style animated text materials (**Fire, Water, Electric, Sand, Smoke, Snow**). |
-| **Pro FFmpeg Export Pipeline** | Export seamless loops in **MP4 (H.264)**, two-pass high-palette **GIF**, lightweight animated **WebP**, or **MOV ProRes 4444** with soft alpha transparency, plus editable `.kocomotion` project files. |
+| **High-Quality Video Export** | Export seamless loops in **MP4 (H.264)**, **GIF**, animated **WebP**, or **MOV ProRes 4444** with soft alpha transparency, plus editable `.kocomotion` project files. |
 
 ---
 
 ## Quick Installation (Windows 10 / 11, 64-bit)
 
-1. Download **`KocoMotion-Setup-*-x64-*.exe`** from the [**Latest Release**](https://github.com/miguelperezvanegas/KocoMotion-releases/releases/latest).
+1. Open the [**Latest Release**](https://github.com/miguelperezvanegas/KocoMotion-releases/releases/latest). Under **Assets**, select **`KocoMotion-Setup-*-x64-*.exe`**. The `Source code` archives are repository documentation and images.
 2. Run the installer with an active Internet connection. It installs cleanly for your user account (no administrator privileges required), automatically downloads **FFmpeg Essentials (~34 MB)** from GitHub / Gyan.dev, verifies its **SHA-256** hash, and places it alongside KocoMotion.
 3. Launch **KocoMotion Studio Pro** from the Windows Start menu.
 
@@ -129,7 +137,7 @@ Get-FileHash .\KocoMotion-Setup-*.exe -Algorithm SHA256
 
 Compare the output hash with the value published in `SHA256.txt` on the release page.
 
-> **Windows SmartScreen note:** Early `v0.1.0` builds are not commercially code-signed yet, so Windows SmartScreen may show an *"Unknown publisher"* warning. After verifying the SHA-256 hash above, click **More info → Run anyway** to proceed.
+> **Windows SmartScreen note:** The current installer is unsigned, so Windows may display an unknown-publisher warning. Download from the official release page, verify the SHA-256 hash and proceed only if you trust the source. The hash lets you check that your copy matches the file published here.
 
 ---
 
@@ -145,7 +153,7 @@ Compare the output hash with the value published in `SHA256.txt` on the release 
 ## Roadmap
 
 - **`v0.1.x` (Current):** Desktop stability, official app icon & Windows polish, and community bug fixes.
-- **`v0.2.0`:** Full **English, Spanish, and Portuguese** desktop UI localization, easing curves & expanded keyframeable parameters in the timeline.
+- **Planned for `v0.2.0`:** English and Portuguese desktop interface support, easing curves and expanded keyframeable parameters in the timeline.
 - **Future:** Optional cloud project sync across Windows PCs/laptops and code-signed Windows distribution.
 
 ---
@@ -160,7 +168,9 @@ Your feedback directly shapes KocoMotion Studio Pro:
 
 ## Distribution & Third-Party Notices
 
-This repository hosts the official public binary releases of **KocoMotion Studio Pro**. The `v0.1.0` desktop builds are provided free for evaluation and creative use; source code remains proprietary (All Rights Reserved). All open-source dependency and FFmpeg (GPLv3) notices are installed alongside the application in the `Licencias\` folder.
+This repository hosts the official public releases of **KocoMotion Studio Pro**, developed by Miguel Perez Vanegas. The v0.1.0 desktop builds are provided free for evaluation and creative use. Videos and animations you create with KocoMotion may be used in personal and commercial projects without additional restrictions from KocoMotion. Respect the rights of any third-party images, fonts and other materials you incorporate.
+
+The application source code remains proprietary (All Rights Reserved). Third-party license notices, including FFmpeg (GPLv3), are installed alongside the application in the `Licencias\` folder.
 
 ---
 
@@ -180,12 +190,16 @@ This repository hosts the official public binary releases of **KocoMotion Studio
 
 ### Instalación rápida en Windows (10 / 11, 64 bits)
 
-1. Descarga el instalador más reciente (`KocoMotion-Setup-*-x64-*.exe`) en [**Último Release**](https://github.com/miguelperezvanegas/KocoMotion-releases/releases/latest).
+1. Abre la [**última versión**](https://github.com/miguelperezvanegas/KocoMotion-releases/releases/latest). En **Assets** (archivos de descarga), elige `KocoMotion-Setup-*-x64-*.exe`.
 2. Ejecútalo con conexión a Internet: se instala para tu cuenta de usuario (sin permisos de administrador) y descarga/verifica automáticamente **FFmpeg** mediante **SHA-256**.
 3. Abre **KocoMotion Studio Pro** desde el menú Inicio.
 
-> **Nota sobre Windows SmartScreen:** Esta compilación inicial `v0.1.0` aún no cuenta con certificado comercial de firma de código, por lo que Windows puede mostrar una advertencia. Puedes comprobar la integridad del archivo con `Get-FileHash .\KocoMotion-Setup-*.exe -Algorithm SHA256` frente al archivo `SHA256.txt` del release y luego pulsar **Más información → Ejecutar de todas formas**.
+> **Nota sobre Windows SmartScreen.** El instalador aún carece de firma digital. Obtén el archivo desde la última versión oficial y comprueba su integridad con `Get-FileHash .\KocoMotion-Setup-*.exe -Algorithm SHA256` y el archivo `SHA256.txt` antes de decidir si deseas ejecutarlo.
+
+Los videos y animaciones que crees con KocoMotion pueden utilizarse en proyectos personales y comerciales sin restricciones adicionales por parte de KocoMotion. Respeta los derechos de los recursos de terceros que utilices.
 
 ### 🇧🇷 Português
 
-**KocoMotion Studio Pro** dá vida a imagens estáticas com aceleração GPU (**DirectX 12**), 50 efeitos em 13 categorias, linha do tempo por camadas com quadros-chave e exportação em **MP4, GIF, WebP e MOV com canal alfa**. A interface inicial da `v0.1.0` está em espanhol; o suporte completo em **português** e **inglês** está previsto para a **`v0.2.0`**. Baixe a versão mais recente em [**Latest Release**](https://github.com/miguelperezvanegas/KocoMotion-releases/releases/latest).
+**KocoMotion Studio Pro** dá vida a fotos e ilustrações com efeitos de água, vento, fogo, luz e partículas, camadas animadas e exportação em **MP4, GIF, WebP e MOV com transparência**. A interface atual está em espanhol. Português e inglês estão previstos para a v0.2.0.
+
+Baixe o instalador `.exe` na seção **Assets** da [versão mais recente](https://github.com/miguelperezvanegas/KocoMotion-releases/releases/latest). Os vídeos e as animações criados com o KocoMotion podem ser usados em projetos pessoais e comerciais sem restrições adicionais por parte do KocoMotion. Respeite os direitos dos materiais de terceiros que utilizar.
